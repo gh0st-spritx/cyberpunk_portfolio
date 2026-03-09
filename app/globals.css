@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyan-400: #22d3ee;
+  --color-magenta-500: #ec4899;
+  --color-green-500: #22c55e;
+  --color-yellow-400: #facc15;
+
+  --animate-glitch-1: glitch-1 2s infinite linear alternate-reverse;
+  --animate-glitch-2: glitch-2 3s infinite linear alternate-reverse;
+  --animate-glitch-3: glitch-3 1.5s infinite linear alternate-reverse;
+
+  @keyframes glitch-1 {
+    0% {
+      clip-path: inset(20% 0 80% 0);
+      transform: translate(-2px, 1px);
+    }
+    20% {
+      clip-path: inset(60% 0 10% 0);
+      transform: translate(2px, -1px);
+    }
+    40% {
+      clip-path: inset(40% 0 50% 0);
+      transform: translate(-2px, 2px);
+    }
+    60% {
+      clip-path: inset(80% 0 5% 0);
+      transform: translate(2px, -2px);
+    }
+    80% {
+      clip-path: inset(10% 0 70% 0);
+      transform: translate(-1px, 1px);
+    }
+    100% {
+      clip-path: inset(30% 0 50% 0);
+      transform: translate(1px, -1px);
+    }
+  }
+
+  @keyframes glitch-2 {
+    0% {
+      clip-path: inset(10% 0 60% 0);
+      transform: translate(2px, -1px);
+    }
+    20% {
+      clip-path: inset(80% 0 5% 0);
+      transform: translate(-2px, 1px);
+    }
+    40% {
+      clip-path: inset(30% 0 20% 0);
+      transform: translate(2px, 2px);
+    }
+    60% {
+      clip-path: inset(50% 0 30% 0);
+      transform: translate(-2px, -2px);
+    }
+    80% {
+      clip-path: inset(5% 0 80% 0);
+      transform: translate(1px, 1px);
+    }
+    100% {
+      clip-path: inset(40% 0 10% 0);
+      transform: translate(-1px, -1px);
+    }
+  }
+
+  @keyframes glitch-3 {
+    0% {
+      clip-path: inset(50% 0 30% 0);
+      transform: translate(-1px, 2px);
+    }
+    20% {
+      clip-path: inset(10% 0 80% 0);
+      transform: translate(1px, -2px);
+    }
+    40% {
+      clip-path: inset(70% 0 10% 0);
+      transform: translate(-2px, 1px);
+    }
+    60% {
+      clip-path: inset(20% 0 50% 0);
+      transform: translate(2px, -1px);
+    }
+    80% {
+      clip-path: inset(60% 0 20% 0);
+      transform: translate(-1px, -1px);
+    }
+    100% {
+      clip-path: inset(5% 0 70% 0);
+      transform: translate(1px, 1px);
+    }
+  }
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  cursor: none; /* Hide default cursor */
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #000;
+}
+::-webkit-scrollbar-thumb {
+  background: #22d3ee;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ec4899;
+}
